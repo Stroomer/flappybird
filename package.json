@@ -1,0 +1,35 @@
+{
+  "name": "flappybird",
+  "version": "1.0.0",
+  "description": "A simple game build with the tutorial of ExcaliburJS and TS",
+  "keywords": [
+    "flappybird",
+    "excaliburjs",
+    "ts",
+    "dev"
+  ],
+  "homepage": "https://github.com/Stroomer/flappybird#readme",
+  "bugs": {
+    "url": "https://github.com/Stroomer/flappybird/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stroomer/flappybird.git"
+  },
+  "license": "MIT",
+  "author": "LukasStroomer",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "vite",
+    "build": "tsc && vite build",
+    "serve": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "6.0.2",
+    "vite": "8.0.3"
+  },
+  "dependencies": {
+    "excalibur": "0.32.0"
+  }
+}
